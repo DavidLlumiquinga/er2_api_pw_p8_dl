@@ -1,0 +1,8 @@
+uce\edu\we\api\GreetingResource.class
+uce\edu\we\api\repository\EstudianteRepo.class
+uce\edu\we\api\service\IEstudianteService.class
+uce\edu\we\api\controller\EstudianteController.class
+uce\edu\we\api\MyEntity.class
+uce\edu\we\api\repository\modelo\Estudiante.class
+uce\edu\we\api\service\EstudianteService.class
+uce\edu\we\api\repository\IEstudianterepo.class
